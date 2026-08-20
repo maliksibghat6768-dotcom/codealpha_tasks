@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashcard Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1>Flashcard Quiz</h1>
+      <p class="subtitle">Study smarter, one card at a time.</p>
+    </header>
+
+    <main>
+      <section class="study-section" aria-labelledby="study-heading">
+        <h2 id="study-heading" class="visually-hidden">Study flashcards</h2>
+
+        <article class="flashcard" id="flashcard" aria-live="polite">
+          <p class="card-label" id="card-label">Question</p>
+          <p class="card-text" id="card-text"></p>
+          <p class="empty-state" id="empty-state" hidden>
+            No flashcards available.<br>
+            Create your first flashcard to start studying.
+          </p>
+        </article>
+
+        <div class="card-actions">
+          <button type="button" id="toggle-answer-btn" class="btn btn-primary">
+            Show Answer
+          </button>
+        </div>
+
+        <nav class="navigation" aria-label="Flashcard navigation">
+          <button type="button" id="prev-btn" class="btn btn-secondary">Previous</button>
+          <p class="counter" id="counter" aria-live="polite">0 / 0</p>
+          <button type="button" id="next-btn" class="btn btn-secondary">Next</button>
+        </nav>
+
+        <div class="extra-actions">
+          <button type="button" id="shuffle-btn" class="btn btn-outline">Shuffle Cards</button>
+          <button type="button" id="reset-btn" class="btn btn-outline">Reset Example Cards</button>
+        </div>
+      </section>
+
+      <section class="manage-section" aria-labelledby="manage-heading">
+        <h2 id="manage-heading">Manage Flashcards</h2>
+
+        <form id="flashcard-form" class="card-form" novalidate>
+          <div class="field">
+            <label for="question-input">Question</label>
+            <textarea id="question-input" name="question" rows="3" required></textarea>
+            <p class="field-error" id="question-error" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="answer-input">Answer</label>
+            <textarea id="answer-input" name="answer" rows="3" required></textarea>
+            <p class="field-error" id="answer-error" role="alert"></p>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="submit-btn" class="btn btn-primary">Add Flashcard</button>
+            <button type="button" id="cancel-edit-btn" class="btn btn-secondary" hidden>Cancel Edit</button>
+          </div>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+
+        <h3 class="list-heading">Your flashcards</h3>
+        <ul class="flashcard-list" id="flashcard-list"></ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

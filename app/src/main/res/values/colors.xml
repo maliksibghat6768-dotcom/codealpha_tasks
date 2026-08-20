@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="page_bg">#F3F6FB</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#1C2430</color>
+    <color name="text_muted">#5B6778</color>
+    <color name="primary">#2F6FED</color>
+    <color name="primary_dark">#2459C9</color>
+    <color name="danger">#C23B3B</color>
+    <color name="success">#1F7A45</color>
+    <color name="field_border">#D8E0EA</color>
+    <color name="button_secondary">#E8EEF8</color>
+</resources>
