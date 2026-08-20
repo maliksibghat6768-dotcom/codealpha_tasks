@@ -1,0 +1,185 @@
+:root {
+    --bg-start: #1b2430;
+    --bg-end: #3d4f6f;
+    --card-bg: #f7f4ee;
+    --text: #1c2430;
+    --muted: #5b6573;
+    --accent: #2f6fed;
+    --accent-hover: #1f58c9;
+    --focus: #d97706;
+    --shadow: 0 18px 40px rgba(12, 18, 28, 0.28);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--text);
+    background: linear-gradient(160deg, var(--bg-start), var(--bg-end));
+    line-height: 1.5;
+}
+
+.page {
+    width: min(720px, calc(100% - 2rem));
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 2.5rem 0 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0 0 0.4rem;
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+    color: #f8f5ef;
+    letter-spacing: 0.02em;
+}
+
+.subtitle {
+    margin: 0 0 1.8rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    color: #d7dde8;
+}
+
+.quote-card {
+    width: 100%;
+    padding: 2.4rem 2rem 1.8rem;
+    background: var(--card-bg);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    position: relative;
+}
+
+.quote-mark {
+    display: block;
+    font-size: 4rem;
+    line-height: 0.6;
+    color: var(--accent);
+    margin-bottom: 0.8rem;
+}
+
+blockquote {
+    margin: 0;
+}
+
+.quote-text {
+    margin: 0;
+    font-size: clamp(1.15rem, 3.2vw, 1.7rem);
+    font-style: italic;
+    color: var(--text);
+    transition: opacity 0.22s ease;
+}
+
+.quote-author {
+    margin: 1.2rem 0 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.98rem;
+    color: var(--muted);
+    transition: opacity 0.22s ease;
+}
+
+.quote-counter {
+    margin: 0.9rem 0 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.82rem;
+    color: #7b8494;
+}
+
+.quote-card.is-fading .quote-text,
+.quote-card.is-fading .quote-author {
+    opacity: 0;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+    width: 100%;
+}
+
+.btn {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    border: 0;
+    border-radius: 999px;
+    padding: 0.85rem 1.4rem;
+    min-height: 48px;
+    min-width: 140px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: #fff;
+    box-shadow: 0 8px 18px rgba(47, 111, 237, 0.35);
+}
+
+.btn-primary:hover {
+    background: var(--accent-hover);
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: #eef2f8;
+    color: #243044;
+}
+
+.btn-secondary:hover {
+    background: #e1e8f3;
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+}
+
+.btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.status {
+    min-height: 1.4rem;
+    margin: 1rem 0 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.92rem;
+    color: #dce6f7;
+}
+
+@media (max-width: 600px) {
+    .page {
+        width: min(100% - 1.5rem, 720px);
+        padding: 1.6rem 0 2rem;
+    }
+
+    .quote-card {
+        padding: 1.8rem 1.2rem 1.4rem;
+        border-radius: 16px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}

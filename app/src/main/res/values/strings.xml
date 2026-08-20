@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Random Quote Generator</string>
+    <string name="header_title">Random Quote Generator</string>
+    <string name="header_subtitle">Get inspired with a new quote.</string>
+    <string name="new_quote">New Quote</string>
+    <string name="copy_quote">Copy Quote</string>
+    <string name="share">Share</string>
+    <string name="quote_copied">Quote copied!</string>
+    <string name="copy_failed">Unable to copy. Please copy the quote manually.</string>
+    <string name="no_quotes">No quotes are available right now.</string>
+    <string name="quote_mark">“</string>
+    <string name="quote_counter">Quote %1$d of %2$d</string>
+    <string name="share_chooser">Share quote</string>
+    <string name="unknown_author">Unknown</string>
+    <string name="quote_content_description">Current quote</string>
+</resources>

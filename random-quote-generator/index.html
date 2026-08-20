@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple random quote generator that displays inspirational quotes and authors.">
+    <title>Random Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <header class="header">
+            <h1>Random Quote Generator</h1>
+            <p class="subtitle">Get inspired with a new quote.</p>
+        </header>
+
+        <section class="quote-card" aria-live="polite" aria-atomic="true">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <blockquote>
+                <p id="quote-text" class="quote-text"></p>
+            </blockquote>
+            <p id="quote-author" class="quote-author"></p>
+            <p id="quote-counter" class="quote-counter" hidden></p>
+        </section>
+
+        <div class="actions">
+            <button type="button" id="new-quote-btn" class="btn btn-primary">
+                New Quote
+            </button>
+            <button type="button" id="copy-quote-btn" class="btn btn-secondary">
+                Copy Quote
+            </button>
+            <button type="button" id="share-quote-btn" class="btn btn-secondary">
+                Share
+            </button>
+        </div>
+
+        <p id="status-message" class="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
